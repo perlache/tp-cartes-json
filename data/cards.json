@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "title": "React Native",
+    "description": "Créer des apps mobiles cross-platform.",
+    "image": "https://reactnative.dev/img/tiny_logo.png",
+    "url": "https://reactnative.dev/"
+  },
+  {
+    "id": "2",
+    "title": "Expo",
+    "description": "Simplifie le développement React Native.",
+    "image": "https://expo.dev/static/images/expo-icon.png",
+    "url": "https://expo.dev/"
+  }
+]
